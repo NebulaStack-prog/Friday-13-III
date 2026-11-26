@@ -2,9 +2,14 @@
 
 <img src="https://github.com/NebulaStack-prog/Friday-13-III/raw/main/FrDay13-III.jpg" width="200" height="230">
 
-* **ID:** NS-022
-  
-* **Status:** Product
+| Project Information | Details |
+|---|---|
+| Project ID | NS-022 |
+| Direction | Games |
+| Development Phase | Phase II |
+| Version | v1.0.0 |
+| Platform | Windows / Python |
+| Status | Product |
 
 > **A survival horror snake game.** The night of Friday the 13th. A relentless hunter stalks the camp. Collect the amulets, open the gate, and escape – or become another name on the list.
 
